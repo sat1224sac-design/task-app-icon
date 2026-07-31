@@ -1,6 +1,6 @@
 # task-app-icon
 
-社内タスク管理アプリ（Google Apps Script製）のアイコンを配信するためのリポジトリ。
+社内Google Apps Scriptアプリのアイコンを配信するためのリポジトリ。
 
 ## なぜ公開しているのか
 
@@ -16,11 +16,21 @@ Googleドライブの共有URLは画像への直リンクではないため使�
 
 ## URL
 
+### タスク管理アプリ
+
 | ファイル | 用途 | URL |
 | --- | --- | --- |
 | `icon-32.png` | ファビコン | `https://raw.githubusercontent.com/sat1224sac-design/task-app-icon/main/icon-32.png` |
 | `icon-64.png` | 高解像度ディスプレイ向け | `https://raw.githubusercontent.com/sat1224sac-design/task-app-icon/main/icon-64.png` |
 | `icon-180.png` | ホーム画面追加時 | `https://raw.githubusercontent.com/sat1224sac-design/task-app-icon/main/icon-180.png` |
+
+### 集客ダッシュボード
+
+| ファイル | 用途 | URL |
+| --- | --- | --- |
+| `shukyaku-icon-32.png` | ファビコン | `https://raw.githubusercontent.com/sat1224sac-design/task-app-icon/main/shukyaku-icon-32.png` |
+| `shukyaku-icon-64.png` | 高解像度ディスプレイ向け | `https://raw.githubusercontent.com/sat1224sac-design/task-app-icon/main/shukyaku-icon-64.png` |
+| `shukyaku-icon-180.png` | ホーム画面追加時 | `https://raw.githubusercontent.com/sat1224sac-design/task-app-icon/main/shukyaku-icon-180.png` |
 
 ## 差し替えるとき
 
